@@ -38,9 +38,13 @@ for print preview.
 
 src/
 ├── components/
+
 ├── data/
+
 ├── pages/
+
 ├── styles/
+
 
 ## Author
 
