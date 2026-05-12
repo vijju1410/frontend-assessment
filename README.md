@@ -37,6 +37,7 @@ for print preview.
 ## Folder Structure
 
 src/
+
 ├── components/
 
 ├── data/
