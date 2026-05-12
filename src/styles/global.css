@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #dcdcdc;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  background: white;
+  margin: 20px auto;
+  padding: 10mm;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.report-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.report-header h1 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.report-section {
+  border: 1px solid black;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  background: #f3f3f3;
+  border-bottom: 1px solid black;
+  padding: 5px 8px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.section-content {
+  padding: 0;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table td {
+  border: 1px solid black;
+  padding: 4px 6px;
+  font-size: 12px;
+}
+
+.label-cell {
+  width: 35%;
+  font-weight: bold;
+}
+
+.value-cell {
+  width: 65%;
+}
+
+.footer {
+  text-align: right;
+  margin-top: 20px;
+  font-size: 12px;
+}

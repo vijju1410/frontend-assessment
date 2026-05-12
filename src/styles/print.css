@@ -1,0 +1,25 @@
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+
+  body {
+    background: white;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+    page-break-after: always;
+  }
+
+  .report-section {
+    page-break-inside: avoid;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+}
